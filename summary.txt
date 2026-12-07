@@ -1,0 +1,17 @@
+KOSPI 2026-12-07 close 5238.16
+  3M return -25.1%
+  6M return -35.8%
+  9M return -6.2%
+  12M return +27.8%
+
+[KOSPI breadth 2026-12-04] adv 127 / dec 759 / unch 49
+   52w high 16.0 low 22.0 | 3m high 26.0 low 47.0
+[KOSDAQ breadth 2026-12-04] adv 288 / dec 1404 / unch 145
+   52w high 43.0 low 59.0 | 3m high 98.0 low 103.0
+
+[credit loan balance 20261203] 24.57 trillion KRW (prev day +0.06)
+
+date=2026-12-07
+sigma_hat=0.6149
+stock_weight=0.2927
+cash_weight=0.7073
