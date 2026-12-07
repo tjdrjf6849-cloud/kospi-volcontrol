@@ -26,13 +26,16 @@ def call(label, url, extra):
 today = dt.date.today()
 days = [(today - dt.timedelta(days=i)).strftime("%Y%m%d") for i in range(1, 6)]
 
-stock_urls = [
-    "https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo",
-    "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo",
-]
-for u in stock_urls:
+cands = []
+for base in [
+    "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2",
+    "https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService_V2",
+]:
+    for op in ["getStockPriceInfo", "getStockPriceInfoV2", "getStockPrice",
+               "getStockSecuritiesPriceInfo", "getStockPriceInfo_V2"]:
+        cands.append(f"{base}/{op}")
+for u in cands:
     call("stock price", u, {"basDt": days[0]})
-    call("stock price range", u, {"beginBasDt": days[4], "endBasDt": days[0]})
 
 credit_urls = [
     "https://apis.data.go.kr/1160100/service/GetKofiaStatisticsInfoService/getGrantingOfCreditBalanceInfo",
