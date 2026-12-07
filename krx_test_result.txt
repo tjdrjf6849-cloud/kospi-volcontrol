@@ -1,0 +1,13 @@
+run at 2026-12-07 02:13:42.144114 UTC
+range 20261028-20261206
+
+[KOSPI index] status=400 len=6
+   head: LOGOUT
+[all stocks price] status=400 len=6
+   head: LOGOUT
+[PER/PBR] status=400 len=6
+   head: LOGOUT
+[investor daily] status=400 len=6
+   head: LOGOUT
+[KRX main page] status=200 len=531243
+[KOFIA freesis] ERROR ConnectTimeout: HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7a9432f5ef50>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=30)'))
