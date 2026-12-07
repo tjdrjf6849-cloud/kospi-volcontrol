@@ -1,0 +1,35 @@
+name: collect
+on:
+  schedule:
+    - cron: "30 5 * * 2-6"
+  workflow_dispatch:
+    inputs:
+      lookback:
+        description: "days to look back"
+        default: "7"
+permissions:
+  contents: write
+concurrency:
+  group: collect
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pandas numpy
+      - run: python collect.py
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          LOOKBACK: ${{ github.event.inputs.lookback || '7' }}
+      - run: python breadth.py
+      - run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data summary.txt
+          git commit -m "collect" || echo "no changes"
+          git pull --rebase || true
+          git push
