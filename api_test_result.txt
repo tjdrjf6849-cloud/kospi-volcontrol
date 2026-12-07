@@ -1,17 +1,33 @@
-run at 2026-12-07 02:27:54.886603 UTC
+run at 2026-12-07 02:34:28.987214 UTC
 key_len=64
 
-[stock price] status=403 len=192
-   url: https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo
-   head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",       "returnAuthMsg": "등록되지 않은 서비스키",       "returnReasonCode": "30"     }   } }
-[stock price range] status=403 len=192
-   url: https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo
-   head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",       "returnAuthMsg": "등록되지 않은 서비스키",       "returnReasonCode": "30"     }   } }
 [stock price] status=400 len=190
    url: https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo
    head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "NO_OPENAPI_SERVICE_ERROR",       "returnAuthMsg": "해당 오픈API 서비스가 없거나 폐기됨",       "returnReasonCode": "12"     }   } }
-[stock price range] status=400 len=190
-   url: https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo
+[stock price] status=400 len=190
+   url: https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfoV2
+   head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "NO_OPENAPI_SERVICE_ERROR",       "returnAuthMsg": "해당 오픈API 서비스가 없거나 폐기됨",       "returnReasonCode": "12"     }   } }
+[stock price] status=400 len=190
+   url: https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPrice
+   head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "NO_OPENAPI_SERVICE_ERROR",       "returnAuthMsg": "해당 오픈API 서비스가 없거나 폐기됨",       "returnReasonCode": "12"     }   } }
+[stock price] status=400 len=190
+   url: https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockSecuritiesPriceInfo
+   head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "NO_OPENAPI_SERVICE_ERROR",       "returnAuthMsg": "해당 오픈API 서비스가 없거나 폐기됨",       "returnReasonCode": "12"     }   } }
+[stock price] status=200 len=142
+   url: https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2
+   head: {"response":{"header":{"resultCode":"00","resultMsg":"NORMAL SERVICE."},"body":{"numOfRows":3,"pageNo":1,"totalCount":0,"items":{"item":[]}}}}
+[stock price] ERROR ReadTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)
+[stock price] status=400 len=190
+   url: https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService_V2/getStockPriceInfoV2
+   head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "NO_OPENAPI_SERVICE_ERROR",       "returnAuthMsg": "해당 오픈API 서비스가 없거나 폐기됨",       "returnReasonCode": "12"     }   } }
+[stock price] status=400 len=190
+   url: https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService_V2/getStockPrice
+   head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "NO_OPENAPI_SERVICE_ERROR",       "returnAuthMsg": "해당 오픈API 서비스가 없거나 폐기됨",       "returnReasonCode": "12"     }   } }
+[stock price] status=400 len=190
+   url: https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService_V2/getStockSecuritiesPriceInfo
+   head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "NO_OPENAPI_SERVICE_ERROR",       "returnAuthMsg": "해당 오픈API 서비스가 없거나 폐기됨",       "returnReasonCode": "12"     }   } }
+[stock price] status=400 len=190
+   url: https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2
    head: {   "OpenAPI_ServiceResponse": {     "cmmMsgHeader": {       "errMsg": "NO_OPENAPI_SERVICE_ERROR",       "returnAuthMsg": "해당 오픈API 서비스가 없거나 폐기됨",       "returnReasonCode": "12"     }   } }
 [credit balance] status=200 len=663
    url: https://apis.data.go.kr/1160100/service/GetKofiaStatisticsInfoService/getGrantingOfCreditBalanceInfo
