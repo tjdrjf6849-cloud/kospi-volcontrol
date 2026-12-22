@@ -1,4 +1,4 @@
-date=2026-12-18
-sigma_hat=0.5855
-stock_weight=0.3074
-cash_weight=0.6926
+date=2026-12-21
+sigma_hat=0.5782
+stock_weight=0.3113
+cash_weight=0.6887
