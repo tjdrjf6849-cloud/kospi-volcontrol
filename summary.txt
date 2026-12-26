@@ -1,8 +1,8 @@
-KOSPI 2026-12-23 close 5223.44
-  3M return -26.2%
-  6M return -36.3%
-  9M return -3.4%
-  12M return +26.9%
+KOSPI 2026-12-24 close 5246.43
+  3M return -25.9%
+  6M return -38.1%
+  9M return -5.5%
+  12M return +27.7%
 
 [KOSPI breadth 2026-12-23] adv 682 / dec 189 / unch 36
    52w high 12.0 low 1.0 | 3m high 77.0 low 4.0
@@ -16,7 +16,7 @@ KOSPI 2026-12-23 close 5223.44
 
 [credit loan balance 20261223] 26.04 trillion KRW (prev day +0.10)
 
-date=2026-12-23
-sigma_hat=0.5363
-stock_weight=0.3356
-cash_weight=0.6644
+date=2026-12-24
+sigma_hat=0.5361
+stock_weight=0.3358
+cash_weight=0.6642
