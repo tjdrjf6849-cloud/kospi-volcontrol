@@ -1,8 +1,8 @@
-KOSPI 2026-12-29 close 5238.44
-  3M return -23.8%
-  6M return -37.6%
-  9M return -3.7%
-  12M return +24.1%
+KOSPI 2026-12-30 close 5177.80
+  3M return -24.3%
+  6M return -38.9%
+  9M return -1.9%
+  12M return +22.9%
 
 [KOSPI breadth 2026-12-29] adv 564 / dec 314 / unch 29
    52w high 4.0 low 8.0 | 3m high 31.0 low 18.0
@@ -14,9 +14,9 @@ KOSPI 2026-12-29 close 5238.44
 [KOSPI 52w new lows 8] 범양건영(-33.3%), NH올원리츠(-8.4%), 한국토지신탁(-5.2%), 새론오토모티브(-3.9%), 하이트진로2우B(-3.8%), 하이트진로홀딩스우(-3.6%), 맥쿼리인프라(-3.3%), 미래아이앤지(-2.7%)
 [KOSDAQ 52w new lows 16] 광진실업(-14.9%), 대동금속(-8.5%), 정상제이엘에스(-7.1%), 엑셀세라퓨틱스(-3.3%), 와이랩(-3.2%), 진로발효(-2.1%), 이미지스(-1.9%), 아이텍(-1.5%), 스타플렉스(-1.5%), NHN벅스(-1.5%), SG(-1.0%), 이상네트웍스(-0.8%), 에스지헬스케어(-0.5%), 라파스(-0.5%), 아세아텍(-0.4%), 나인앤컴퍼니(-0.1%)
 
-[credit loan balance 20261229] 26.29 trillion KRW (prev day -0.00)
+[credit loan balance 20261230] 26.35 trillion KRW (prev day +0.06)
 
-date=2026-12-29
-sigma_hat=0.5010
-stock_weight=0.3593
-cash_weight=0.6407
+date=2026-12-30
+sigma_hat=0.5008
+stock_weight=0.3594
+cash_weight=0.6406
